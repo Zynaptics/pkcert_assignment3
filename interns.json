@@ -1,0 +1,14 @@
+{
+    "interns": [
+        {
+            "name": "Ali",
+            "age": 22,
+            "course": "AI"
+        },
+        {
+            "name": "Sara",
+            "age": 21,
+            "course": "Software Development"
+        }
+    ]
+}
